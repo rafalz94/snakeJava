@@ -19,7 +19,7 @@ public class Board extends JPanel implements ActionListener {
     private final int B_HEIGHT = 900;
     private final int DOT_SIZE = 10;
     private final int ALL_DOTS = 8100;
-    private final int RAND_POS = 29;
+    private final int RAND_POS = B_WIDTH / DOT_SIZE;
     private final int DELAY = 140;
 
     private final int x[] = new int[ALL_DOTS];
